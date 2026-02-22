@@ -14,16 +14,16 @@
     <header class="header">
         <div class="header__logo">
             <img class="header__logo-image" src="./assets/favicon/logo.svg" alt="logo">
-            <div class="header__logo-heading">
-                <img class="header__logo-heading-letter" src="./assets/favicon/H.svg" alt="H">
-                <img class="header__logo-heading-letter" src="./assets/favicon/O.svg" alt="O">
-                <img class="header__logo-heading-letter" src="./assets/favicon/S.svg" alt="S">
-                <img class="header__logo-heading-letter" src="./assets/favicon/T.svg" alt="T">
-                <img class="header__logo-heading-letter" src="./assets/favicon/E.svg" alt="E">
-                <img class="header__logo-heading-letter" src="./assets/favicon/R.svg" alt="R">
-                <img class="header__logo-heading-letter" src="./assets/favicon/dot.svg" alt="dot">
-                <img class="header__logo-heading-letter" src="./assets/favicon/K.svg" alt="K">
-                <img class="header__logo-heading-letter" src="./assets/favicon/Z.svg" alt="Z">
+            <div loading="lazy" class="header__logo-heading">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/H.svg" alt="H">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/O.svg" alt="O">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/S.svg" alt="S">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/T.svg" alt="T">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/E.svg" alt="E">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/R.svg" alt="R">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/dot.svg" alt="dot">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/K.svg" alt="K">
+                <img loading="lazy" class="header__logo-heading-letter" src="./assets/favicon/Z.svg" alt="Z">
             </div>
         </div>
 
@@ -150,20 +150,23 @@
 
 
         <div class="services">
-            <div class="services__card-header">
-                <div class="services__card-header-content">
-                    <h2>Услуги</h2>
-                    <p>Оставьте заявку на создание сайта или консультацию по разработке проекта и наш менеджер перезвонит вам</p>
+            <div class="services__wrapper">
+                <div class="services__card-header">
+                    <div class="services__card-header-content">
+                        <h2>Услуги</h2>
+                        <p>Оставьте заявку на создание сайта или консультацию по разработке проекта и наш менеджер перезвонит вам</p>
+                    </div>
+                    <button class="services__card-header-button">Оставить заявку</button>
                 </div>
-                <button class="services__card-header-button">Оставить заявку</button>
-            </div>
+    
+                <div class="services__card">
+                    <img class="services__card-image" src="./assets/services/document-code-2.svg" alt="document-code-2">
+                    <div class="services__card-content">
+                        <h3 class="services__card-content-heading">Создание сайтов</h3>
+                        <p class="services__card-content-description">Предлагаем для разработки на выбор 70+ шаблонов на готовом решении и индивидуальную разработку под запросы и особенности бизнеса.</p>
+                    </div>
+                </div>
 
-            <div class="services__card">
-                <img class="services__card-image" src="./assets/services/document-code-2.svg" alt="document-code-2">
-                <div class="services__card-content">
-                    <h3 class="services__card-content-heading">Создание сайтов</h3>
-                    <p class="services__card-content-description">Предлагаем для разработки на выбор 70+ шаблонов на готовом решении и индивидуальную разработку под запросы и особенности бизнеса.</p>
-                </div>
             </div>
 
             <div class="services__card">
@@ -267,21 +270,82 @@
 
 
         <div class="portfolio">
-            <div class="portfolio__image">
-                <img class="portfolio__image-bg" src="./assets/portfolio/tire-pro-bg.jpg" alt="tire-pro-bg">
-                <img class="portfolio__image-logo" src="./assets/portfolio/tire-pro-logo.svg" alt="tire-pro-logo">
+            <div class="portfolio__title">
+                <h2>Эти компании сделали выбор в нашу пользу</h2>
+                <p>и получили свой <span>результат!</span>
             </div>
 
-            <div class="portfolio__description">
-                <h2 class="portfolio__description-title">Разработка интернет магазина для дистрибьютора шин</h2>
-                <ul class="portfolio__description-list">
-                    <li>Разработали уникальный дизайн карточек товаров и каталога.</li>
-                    <li>Настроили для сайта интеграцию с 1С и  СRM системой синхронизации товаров и заказов.</li>
-                    <li>Создали специальные разделы: «Подробнее об акциях», «Запись на шиномонтаж», «Доставка».</li>
-                    <li>Подключили функционал оплаты онлайн, в рассрочку или кредит.</li>
-                    <li>Создали закрытый раздел с заказами для менеджеров, в котором хранятся все данные по услугам.
-                    </li>
-                </ul>
+            <div class="portfolio__wrapper">
+                <div class="portfolio__slides">
+                    
+    
+    
+                    <div class="portfolio__slide portfolio__slide--active" data-slide="0">
+                        <div class="portfolio__content">
+                            <div class="portfolio__description">
+                                <h3 class="portfolio__description-title">Разработка интернет магазина для дистрибьютора шин</h3>
+                                <ul class="portfolio__description-list">
+                                    <li>Разработали уникальный дизайн карточек товаров и каталога.</li>
+                                    <li>Настроили для сайта интеграцию с 1С и CRM системой синхронизации товаров и заказов.</li>
+                                    <li>Создали специальные разделы: «Подробнее об акциях», «Запись на шиномонтаж», «Доставка».</li>
+                                    <li>Подключили функционал оплаты онлайн, в рассрочку или кредит.</li>
+                                    <li>Создали закрытый раздел с заказами для менеджеров, в котором хранятся все данные по услугам.</li>
+                                </ul>
+                            </div>
+                            <div class="portfolio__image">
+                                <img class="portfolio__image-bg" src="./assets/portfolio/tire-pro-bg.jpg" alt="tire-pro-bg">
+                                <img class="portfolio__image-logo" src="./assets/portfolio/tire-pro-logo.svg" alt="tire-pro-logo">
+                            </div>
+                        </div>
+                    </div>
+    
+    
+    
+                    <div class="portfolio__slide" data-slide="1">
+                        <div class="portfolio__content">
+                            <div class="portfolio__description">
+                                <h3 class="portfolio__description-title">Ведение контекстной рекламы для интернет-магазина сантехники</h3>
+                                <ul class="portfolio__description-list">
+                                    <li>Привлекли более 34 000 заявок с сайта через Google Ads и Яндекс.Директ</li>
+                                    <li>На 50% снизили цену клика (CPC), с 0,08$ до 0,04$</li>
+                                    <li>Снизили стоимость обращения с 3,14$ до 0,58$</li>
+                                </ul>
+                            </div>
+                            <div class="portfolio__image">
+                                <img class="portfolio__image-bg" src="./assets/portfolio/kit-bg.jpg" alt="kit-bg">
+                                <img class="portfolio__image-logo" src="./assets/portfolio/kit-logo.svg" alt="kit-logo">
+                            </div>
+                        </div>
+                    </div>
+    
+    
+    
+                    <div class="portfolio__slide" data-slide="2">
+                        <div class="portfolio__content">
+                            <div class="portfolio__description">
+                                <h3 class="portfolio__description-title">Разработка индивидуального корпоративного сайта для сети детских парков</h3>
+                                <ul class="portfolio__description-list">
+                                    <li>Оформили интерфейс в фирменном стиле компании</li>
+                                    <li>Разработали личный кабинет для пользователей и регистрацию через SMS для удобного доступа</li>
+                                    <li>Создали интерфейс для просмотра и скачивания купленных билетов с QR-кодом из 1С и накопленных бонусов</li>
+                                    <li>Провели интеграцию с 1С для синхронизации: актуальных цен, свободных билетов и залов</li>
+                                    <li>Внедрили онлайн-оплату билетов и бронирование мероприятий</li>
+                                </ul>
+                            </div>
+                            <div class="portfolio__image">
+                                <img class="portfolio__image-bg" src="./assets/portfolio/avatariya-bg.png" alt="avatariya-bg">
+                                <img class="portfolio__image-logo" src="./assets/portfolio/avatariya-logo.svg" alt="avatariya-logo">
+                            </div>
+                        </div>
+                    </div>
+    
+                </div>
+            </div>
+
+            <div class="portfolio__dots">
+                <button type="button" class="portfolio__dot portfolio__dot--active" data-dot="0"></button>
+                <button type="button" class="portfolio__dot" data-dot="1"></button>
+                <button type="button" class="portfolio__dot" data-dot="2"></button>
             </div>
         </div>
 
@@ -398,43 +462,46 @@
 
     <footer class="footer">
         <div class="footer__wrapper">
-            <div class="footer__copyright">
-                <p>
-                    ©2026 ТОО «Компания Siter.KZ»<br>
-                    Все права защищены
-                </p>
-            </div>
-
-            <div class="footer__links footer__link-1">
-                <p>Алматы: <span>8 727 3 124 226</span></p>
-                <p>Астана: <span>8 7172 696 226</span></p>
-                <p>Караганда: <span>8 7212 940 226</span></p>
-                <p>Мобильный: <span>8 747 094 92 26</span></p>
+            <div class="footer__copyright-wrapper">
+                <div class="footer__copyright">
+                    <p>
+                        ©2026 ТОО «Компания Siter.KZ»<br>
+                        Все права защищены
+                    </p>
+                </div>
+    
+                <div class="footer__links footer__link-1">
+                    <p>Алматы: <span>8 727 3 124 226</span></p>
+                    <p>Астана: <span>8 7172 696 226</span></p>
+                    <p>Караганда: <span>8 7212 940 226</span></p>
+                    <p>Мобильный: <span>8 747 094 92 26</span></p>
+                </div>
             </div>
 
             <div class="footer__divider"></div>
 
-            <div class="footer__links footer__link-2">
-                <p><a href="#">О нас</a></p>
-                <p><a href="#">Портфолио</a></p>
-                <p><a href="#">Блог</a></p>
-                <p><a href="#">Контакты</a></p>
+            <div class="footer__links-wrapper">
+                <div class="footer__links footer__link-2">
+                    <p><a href="#">О нас</a></p>
+                    <p><a href="#">Портфолио</a></p>
+                    <p><a href="#">Блог</a></p>
+                    <p><a href="#">Контакты</a></p>
+                </div>
+    
+                <div class="footer__links footer__link-3">
+                    <p><a href="#">Создание сайтов</a></p>
+                    <p><a href="#">Интернет-магазины</a></p>
+                    <p><a href="#">Индивидуальные решения</a></p>
+                    <p><a href="#">Гранты на разработку</a></p>
+                </div>
+    
+                <div class="footer__links footer__link-4">
+                    <p><a href="#">Интеграция с 1C</a></p>
+                    <p><a href="#">Контекстная реклама</a></p>
+                    <p><a href="#">SEO продвижение</a></p>
+                    <p><a href="#">Поддержка сайтов</a></p>
+                </div>
             </div>
-
-            <div class="footer__links footer__link-3">
-                <p><a href="#">Создание сайтов</a></p>
-                <p><a href="#">Интернет-магазины</a></p>
-                <p><a href="#">Индивидуальные решения</a></p>
-                <p><a href="#">Гранты на разработку</a></p>
-            </div>
-
-            <div class="footer__links footer__link-4">
-                <p><a href="#">Интеграция с 1C</a></p>
-                <p><a href="#">Контекстная реклама</a></p>
-                <p><a href="#">SEO продвижение</a></p>
-                <p><a href="#">Поддержка сайтов</a></p>
-            </div>
-
         </div>
     </footer>
 </body>

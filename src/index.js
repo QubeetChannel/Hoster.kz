@@ -1,9 +1,4 @@
 import './style.scss';
-
-import './burger.js';
-import './accordion.js';
-
-// Сюда — только важные вещи (инициализация, глобальные обработчики и т.п.)
-document.addEventListener('DOMContentLoaded', () => {
-  // Общая инициализация при необходимости
-});
+import './scripts/burger.js';
+import './scripts/accordion.js';
+import './scripts/portfolio.js';
